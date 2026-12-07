@@ -25,6 +25,7 @@ import 'package:sixam_mart_store/features/store/domain/models/review_model.dart'
 import 'package:sixam_mart_store/features/store/domain/models/unit_model.dart';
 import 'package:sixam_mart_store/features/rental_module/profile/controllers/taxi_profile_controller.dart';
 import 'package:sixam_mart_store/helper/image_size_checker.dart';
+import 'package:sixam_mart_store/helper/price_converter_helper.dart';
 import 'package:sixam_mart_store/helper/route_helper.dart';
 import 'package:sixam_mart_store/util/app_constants.dart';
 import 'package:sixam_mart_store/common/widgets/custom_snackbar_widget.dart';
@@ -1712,9 +1713,9 @@ class StoreController extends GetxController implements GetxService {
 
       ///Price & Discount
       final PriceData? priceData = otherData.priceData;
-      priceController?.text = priceData?.unitPrice.toString() ?? '0';
+      priceController?.text = PriceConverterHelper.amountToInputText(priceData?.unitPrice);
       setDiscountTypeIndex(priceData?.discountType == 'amount' ? 1 : 0, true);
-      discountController?.text = priceData?.discountAmount.toString() ?? '0';
+      discountController?.text = PriceConverterHelper.amountToInputText(priceData?.discountAmount);
       stockController?.text = priceData?.totalStock.toString() ?? '0';
       maxOrderQuantityController?.text = (priceData?.maxOrderQuantity ?? priceData?.minimumOrderQuantity ?? 0).toString();
 
@@ -1743,7 +1744,7 @@ class StoreController extends GetxController implements GetxService {
         for (var option in variation.options!) {
           options.add(Option(
             optionNameController: TextEditingController(text: option.optionName),
-            optionPriceController: TextEditingController(text: option.optionPrice.toString()),
+            optionPriceController: TextEditingController(text: PriceConverterHelper.amountToInputText(option.optionPrice)),
           ),
           );
         }

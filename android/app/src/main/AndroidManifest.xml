@@ -38,7 +38,7 @@
         </queries>
 
         <application
-            android:label="6amMart Vendor"
+            android:label="TAGER MAKSAB | تاجر مكسب"
             android:name="${applicationName}"
             android:extractNativeLibs="true"
             android:requestLegacyExternalStorage="true"

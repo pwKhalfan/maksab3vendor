@@ -27,7 +27,6 @@ class InvoiceDialogWidget extends StatelessWidget {
 
   String _priceDecimal(double price) {
     return PriceConverterHelper.convertPrice(price);
-    return price.toStringAsFixed(Get.find<SplashController>().configModel!.digitAfterDecimalPoint!);
   }
 
   @override

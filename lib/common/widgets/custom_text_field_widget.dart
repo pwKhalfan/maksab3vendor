@@ -4,6 +4,7 @@ import 'package:sixam_mart_store/util/dimensions.dart';
 import 'package:sixam_mart_store/util/styles.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:sixam_mart_store/helper/price_converter_helper.dart';
 import 'package:sixam_mart_store/common/widgets/code_picker_widget.dart';
 
 class CustomTextFieldWidget extends StatefulWidget {
@@ -126,7 +127,7 @@ class CustomTextFieldWidgetState extends State<CustomTextFieldWidget> {
             : widget.inputType == TextInputType.visiblePassword ? [AutofillHints.password] : null,
           obscureText: widget.isPassword ? _obscureText : false,
           inputFormatters: widget.inputType == TextInputType.phone ? <TextInputFormatter>[FilteringTextInputFormatter.allow(RegExp('[0-9+]'))]
-              : widget.isAmount ? [FilteringTextInputFormatter.allow(RegExp(r'[0-9.]'))] : widget.isNumber ? [FilteringTextInputFormatter.allow(RegExp(r'[0-9]'))] : null,
+              : widget.isAmount ? [PriceConverterHelper.amountInputFormatter()] : widget.isNumber ? [FilteringTextInputFormatter.allow(RegExp(r'[0-9]'))] : null,
           decoration: InputDecoration(
             enabledBorder: OutlineInputBorder(
               borderRadius: BorderRadius.circular(Dimensions.radiusDefault),

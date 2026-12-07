@@ -2,13 +2,13 @@ import 'package:sixam_mart_store/features/language/domain/models/language_model.
 import 'package:sixam_mart_store/util/images.dart';
 
 class AppConstants {
-  static const String appName = '6amMart Vendor';
+  static const String appName = 'TAGER MAKSAB | تاجر مكسب';
   static const double appVersion = 4.2; ///Flutter SDK: 3.47.5
 
   static const String fontFamily = 'Roboto';
   static const double limitOfPickedVideoSizeInMB = 50;
   static const double maxSizeOfASingleFile = 10;
-  static const String baseUrl = 'http://127.0.0.1:8000';
+  static const String baseUrl = 'https://v3.maksab.om';
 
   static const String configUri = '/api/v1/config';
   static const String loginUri = '/api/v1/auth/vendor/login';

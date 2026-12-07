@@ -112,6 +112,7 @@ class _WithdrawRequestBottomSheetWidgetState extends State<WithdrawRequestBottom
               controller: _amountController,
               capitalization: TextCapitalization.words,
               inputType: TextInputType.number,
+              isAmount: true,
               focusNode: _amountFocus,
               inputAction: TextInputAction.done,
               required: true,
