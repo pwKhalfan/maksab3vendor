@@ -1078,6 +1078,7 @@ class _OrderDetailsScreenState extends State<OrderDetailsScreen> with WidgetsBin
               ) : Padding(
                 padding: const EdgeInsets.symmetric(horizontal: Dimensions.paddingSizeSmall),
                 child: SliderButton(
+                  key: ValueKey('order-status-${controllerOrderModel.orderStatus}'),
                   action: () {
 
                     if(controllerOrderModel.orderStatus == 'pending' && (controllerOrderModel.orderType == 'take_away'
