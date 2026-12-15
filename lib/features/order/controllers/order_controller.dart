@@ -242,6 +242,13 @@ class OrderController extends GetxController implements GetxService {
   }
 
   Future<bool> updateOrderStatus(int? orderID, String status, {bool back = false, String? reason, String? processingTime, bool fromNotification = false}) async {
+    final bool tracksThisOrder = _orderModel != null && _orderModel!.id == orderID;
+    final String? previousStatus = tracksThisOrder ? _orderModel!.orderStatus : null;
+    // The swipe button is keyed by status, so it stays on the old action until
+    // this model changes. The details request only ran on a 10s timer.
+    if (tracksThisOrder && previousStatus != status) {
+      _orderModel!.orderStatus = status;
+    }
     _isLoading = true;
     update();
     List<MultipartBody> pickedPrescriptions = orderServiceInterface.processMultipartData(_pickedPrescriptions);
@@ -259,10 +266,16 @@ class OrderController extends GetxController implements GetxService {
       }else if(back && !fromNotification){
         Get.back();
       }
+      if (orderID != null && tracksThisOrder && !back) {
+        await getOrderDetails(orderID);
+      }
       getCurrentOrders();
       Get.find<ProfileController>().getProfile();
       showCustomSnackBar(responseModel.message, isError: false);
     }else {
+      if (tracksThisOrder && previousStatus != null && _orderModel?.id == orderID) {
+        _orderModel!.orderStatus = previousStatus;
+      }
       showCustomSnackBar(responseModel.message, isError: true);
     }
     _isLoading = false;

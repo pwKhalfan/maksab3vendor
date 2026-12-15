@@ -166,19 +166,21 @@ class SliderButtonState extends State<SliderButton> with SingleTickerProviderSta
   void _commit() {
     if (_busy || widget.disable) return;
     _busy = true;
-    final Function action = widget.action;
-    action();
+    widget.action();
     _vibrate();
-    _animateTo(1, onDone: () {
-      if (!mounted) return;
-      if (widget.dismissible) {
-        setState(() => _hidden = true);
-        return;
-      }
-      _animateTo(0, onDone: () {
-        if (!mounted) return;
-        setState(() => _busy = false);
-      });
+    if (!mounted) return;
+    if (widget.dismissible) {
+      setState(() => _hidden = true);
+      return;
+    }
+    // The status button is replaced as soon as the order updates. If this
+    // same button stays on screen, put the thumb back now instead of holding
+    // it at the end until that rebuild.
+    _settle.stop();
+    _onSettled = null;
+    setState(() {
+      _progress = 0;
+      _busy = false;
     });
   }
 
