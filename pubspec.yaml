@@ -75,6 +75,7 @@ flutter:
 
   assets:
     - assets/image/
+    - assets/image/maksab/
     - assets/image/taxi_image/
     - assets/image/service_module/
     - assets/language/
@@ -82,13 +83,15 @@ flutter:
     - assets/json/
 
   fonts:
-    - family: Roboto
+    - family: IBM Plex Sans Arabic
       fonts:
-        - asset: assets/font/Roboto-Regular.ttf
+        - asset: assets/font/IBMPlexSansArabic-Regular.ttf
           weight: 400
-        - asset: assets/font/Roboto-Medium.ttf
+        - asset: assets/font/IBMPlexSansArabic-Medium.ttf
           weight: 500
-        - asset: assets/font/Roboto-Bold.ttf
+        - asset: assets/font/IBMPlexSansArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/font/IBMPlexSansArabic-Bold.ttf
           weight: 700
-        - asset: assets/font/Roboto-Black.ttf
+        - asset: assets/font/IBMPlexSansArabic-Bold.ttf
           weight: 900

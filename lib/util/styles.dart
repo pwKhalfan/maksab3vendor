@@ -12,7 +12,7 @@ const robotoMedium = TextStyle(
 );
 
 const robotoSemiBold = TextStyle(
-  fontFamily: 'Roboto',
+  fontFamily: AppConstants.fontFamily,
   fontWeight: FontWeight.w600,
 );
 

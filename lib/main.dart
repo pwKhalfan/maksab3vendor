@@ -123,7 +123,7 @@ class MyApp extends StatelessWidget {
                       GetBuilder<ProfileController>(
                         builder: (profileController) {
                           if (profileController.isTrialActive && !profileController.trialWidgetNotShow) {
-                            return Align(alignment: Alignment.bottomRight,
+                            return Align(alignment: AlignmentDirectional.bottomEnd,
                               child: Padding(padding: const EdgeInsets.only(bottom: 90),
                                 child: TrialWidget(subscription: profileController.profileModel!.subscription!),
                               ),

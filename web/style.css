@@ -33,8 +33,8 @@ body {
   white-space: nowrap;
   color: #0000;
   text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000;
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B;
   animation:c10 2s infinite linear;
 }
 .classic-10:before {
@@ -43,35 +43,35 @@ body {
 
 @keyframes c10 {
   9.09% {text-shadow:
-        calc( 0*var(--w)) -10px #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) -10px #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   18.18% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) -10px #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) -10px #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   27.27% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) -10px #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) -10px #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   36.36% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) -10px #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) -10px #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   45.45% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) -10px #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) -10px #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   54.54% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) -10px #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) -10px #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   63.63% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) -10px #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) -10px #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   72.72% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) -10px #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) -10px #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) 0 #00979B}
   81.81% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) -10px #000,calc(-9*var(--w)) 0 #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) -10px #00979B,calc(-9*var(--w)) 0 #00979B}
   90.90% {text-shadow:
-        calc( 0*var(--w)) 0 #000,calc(-1*var(--w)) 0 #000,calc(-2*var(--w)) 0 #000,calc(-3*var(--w)) 0 #000,calc(-4*var(--w)) 0 #000,
-        calc(-5*var(--w)) 0 #000,calc(-6*var(--w)) 0 #000,calc(-7*var(--w)) 0 #000,calc(-8*var(--w)) 0 #000,calc(-9*var(--w)) -10px #000}
+        calc( 0*var(--w)) 0 #00979B,calc(-1*var(--w)) 0 #00979B,calc(-2*var(--w)) 0 #00979B,calc(-3*var(--w)) 0 #00979B,calc(-4*var(--w)) 0 #00979B,
+        calc(-5*var(--w)) 0 #00979B,calc(-6*var(--w)) 0 #00979B,calc(-7*var(--w)) 0 #00979B,calc(-8*var(--w)) 0 #00979B,calc(-9*var(--w)) -10px #00979B}
 }
 
 /**/

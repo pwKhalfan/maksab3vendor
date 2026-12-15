@@ -23,7 +23,7 @@ class _PermissionWarningWidget extends StatelessWidget {
 
                 if(isBatteryPermission)
                   const Padding(
-                    padding: EdgeInsets.only(right: 8.0),
+                    padding: EdgeInsetsDirectional.only(end: 8.0),
                     child: Icon(Icons.warning_rounded, color: Colors.yellow,),
                   ),
 
@@ -37,7 +37,10 @@ class _PermissionWarningWidget extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(width: Dimensions.paddingSizeSmall),
-                    const Icon(Icons.arrow_circle_right_rounded, color: Colors.white, size: 24,),
+                    Transform.flip(
+                      flipX: Directionality.of(context) == TextDirection.rtl,
+                      child: const Icon(Icons.arrow_circle_right_rounded, color: Colors.white, size: 24),
+                    ),
                   ]),
                 ),
 
@@ -45,8 +48,8 @@ class _PermissionWarningWidget extends StatelessWidget {
               ]),
             ),
 
-            Positioned(
-              top: 5, right: 5,
+            PositionedDirectional(
+              top: 5, end: 5,
               child: InkWell(
                 onTap: closeOnTap,
                 child: const Icon(Icons.clear, color: Colors.white, size: 18),

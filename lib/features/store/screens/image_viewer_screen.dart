@@ -64,7 +64,7 @@ class ImageViewerScreen extends StatelessWidget {
                       );
                     }
                   },
-                  child: const Icon(Icons.chevron_left_outlined, size: 40),
+                  child: const Icon(Icons.chevron_left_outlined, size: 40, textDirection: TextDirection.ltr),
                 ),
               ),
             ) : const SizedBox(),
@@ -87,7 +87,7 @@ class ImageViewerScreen extends StatelessWidget {
                       );
                     }
                   },
-                  child: const Icon(Icons.chevron_right_outlined, size: 40),
+                  child: const Icon(Icons.chevron_right_outlined, size: 40, textDirection: TextDirection.ltr),
                 ),
               ),
             ) : const SizedBox(),

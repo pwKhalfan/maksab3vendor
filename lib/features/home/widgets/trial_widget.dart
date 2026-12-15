@@ -30,7 +30,7 @@ class _TrialWidgetState extends State<TrialWidget> {
         height: 60, width: businessController.freeTrialExpand ? 320 : 180,
         decoration: const BoxDecoration(
           color: Color(0xffFF6D6D),
-          borderRadius: BorderRadius.horizontal(left: Radius.circular(Dimensions.radiusDefault)),
+          borderRadius: BorderRadiusDirectional.horizontal(start: Radius.circular(Dimensions.radiusDefault)),
         ),
         child: Row(children: [
           const SizedBox(width: Dimensions.fontSizeExtraSmall),

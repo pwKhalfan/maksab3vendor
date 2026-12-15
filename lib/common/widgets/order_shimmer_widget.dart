@@ -24,7 +24,7 @@ class OrderShimmerWidget extends StatelessWidget {
                 ],
               ),
               Icon(
-                Icons.keyboard_arrow_right,
+                Icons.chevron_right,
                 size: 30,
                 color: Theme.of(context).disabledColor,
               ),

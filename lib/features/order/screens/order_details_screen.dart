@@ -1150,9 +1150,9 @@ class _OrderDetailsScreenState extends State<OrderDetailsScreen> with WidgetsBin
                   ),
                   dismissThresholds: 0.5, dismissible: false, shimmer: true,
                   width: 1170, height: 50, buttonSize: 45, radius: 10,
-                  icon: Center(child: Icon(
-                    Get.find<LocalizationController>().isLtr ? Icons.double_arrow_sharp : Icons.keyboard_arrow_left,
-                    color: Colors.white, size: 20.0,
+                  icon: Center(child: Transform.flip(
+                    flipX: !Get.find<LocalizationController>().isLtr,
+                    child: const Icon(Icons.double_arrow_sharp, color: Colors.white, size: 20.0),
                   )),
                   isLtr: Get.find<LocalizationController>().isLtr,
                   boxShadow: const BoxShadow(blurRadius: 0),

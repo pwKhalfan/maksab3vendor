@@ -5,7 +5,7 @@ class AppConstants {
   static const String appName = 'TAGER MAKSAB | تاجر مكسب';
   static const double appVersion = 4.2; ///Flutter SDK: 3.47.5
 
-  static const String fontFamily = 'Roboto';
+  static const String fontFamily = 'IBM Plex Sans Arabic';
   static const double limitOfPickedVideoSizeInMB = 50;
   static const double maxSizeOfASingleFile = 10;
   static const String baseUrl = 'https://v3.maksab.om';
